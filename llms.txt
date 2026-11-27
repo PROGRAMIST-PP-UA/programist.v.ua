@@ -1,16 +1,18 @@
-# Програміст Роман (RomanDev) - Table of Contents / Зміст сайту
+# DevMaister — Професійна веб-розробка (programist.v.ua)
 
-> Професійна веб-розробка, інтернет-магазини, боти та автоматизація бізнесу.
+> Професійна веб-розробка, інтернет-магазини, Telegram-боти, виправлення помилок, SEO-оптимізація та автоматизація бізнесу. Понад 10 років досвіду, 100% успішних проєктів, оцінка 10/10 на Freelancehunt.
 
-Цей файл містить повний зміст та структуру сайту [programist.v.ua](https://programist.v.ua/) для зручної навігації.
+Цей файл містить структуру сайту [programist.v.ua](https://programist.v.ua/) українською (за замовчуванням) та російською (`/ru/`) мовами для швидкої навігації пошукових систем і великих мовних моделей (LLM).
 
-## 📌 Головне
-- [Головна сторінка](https://programist.v.ua/) - Загальна інформація про послуги, портфоліо та контакти.
-- [Контакти](https://programist.v.ua/contacts) - Зв'язатися зі мною.
-- [Відгуки](https://programist.v.ua/reviews) - Відгуки клієнтів.
-- [Блог](https://programist.v.ua/blog) - Статті про веб-розробку, SEO та фріланс.
+## Головні сторінки
+- [Головна сторінка](https://programist.v.ua/) — Загальна інформація про послуги, процес роботи, орієнтовні ціни та контакти.
+- [Контакти](https://programist.v.ua/contacts) — Зв'язатися в Telegram, телефоном, поштою або через форму.
+- [Відгуки клієнтів](https://programist.v.ua/reviews) — Реальні відгуки з Freelancehunt (67+ відгуків, 10/10).
+- [Блог](https://programist.v.ua/blog) — Експертні статті про веб-розробку, хостинг, індексацію, SEO та фриланс.
+- [Міста](https://programist.v.ua/city) — Географія надання послуг по Україні (віддалена співпраця).
+- [Російська версія сайту](https://programist.v.ua/ru) — Повна версія сайту російською мовою (`/ru/`, `/ru/blog`, `/ru/reviews`, `/ru/contacts`).
 
-## 🛠 Послуги (Services)
+## Послуги (Services)
 - [Виправлення помилок на сайті](https://programist.v.ua/bug-fixing)
 - [Розробка сайту з нуля](https://programist.v.ua/website-development)
 - [Розробка Telegram-ботів](https://programist.v.ua/telegram-bots)
@@ -33,25 +35,31 @@
 - [Налаштування корпоративної пошти](https://programist.v.ua/email-setup)
 - [Авторизація та особисті кабінети](https://programist.v.ua/auth-cabinet)
 
-## 📝 Блог (Статті)
-- [Чому сайт не приносить клієнтів](https://programist.v.ua/blog/chomu-sayt-ne-prynosyt-kliyentiv)
-- [Fiverr розробка сайтів](https://programist.v.ua/blog/fiverr-rozrobka-saytiv)
-- [Freelancehunt - чи найняти розробника напряму](https://programist.v.ua/blog/freelancehunt-chy-naynyaty-rozrobnyka-napryamu)
-- [Kabanchik розробка сайтів](https://programist.v.ua/blog/kabanchik-rozrobka-saytiv)
-- [Лендінг чи багатосторінковий сайт](https://programist.v.ua/blog/landing-chy-bagatostorinkoviy)
-- [OLX розробка сайтів](https://programist.v.ua/blog/olx-rozrobka-saytiv)
-- [Перенесення сайту з Tilda](https://programist.v.ua/blog/perenesennya-saytu-z-tilda)
-- [Сайт на конструкторі vs розробка](https://programist.v.ua/blog/sayt-na-konstruktori-vs-rozrobka)
-- [Сайт під ключ](https://programist.v.ua/blog/sayt-pid-klyuch)
-- [Що потрібно знати перед замовленням](https://programist.v.ua/blog/shcho-potribno-znaty-pered-zamovlennyam)
-- [Скільки коштує підтримка сайту](https://programist.v.ua/blog/skilki-koshtuie-pidtrymka-saytu)
-- [Скільки коштує розробка сайту](https://programist.v.ua/blog/skilki-koshtuie-rozrobka-saytu)
-- [Upwork Ukraine - як знайти програміста](https://programist.v.ua/blog/upwork-ukraine-yak-znayti-programista)
-- [Як вибрати CMS](https://programist.v.ua/blog/yak-vybraty-cms)
+## Блог (Статті)
+- [Чому мій сайт не продає: 5 головних причин](https://programist.v.ua/blog/chomu-sayt-ne-prynosyt-kliyentiv)
+- [Fiverr: чи варто замовляти розробку сайту на закордонній біржі](https://programist.v.ua/blog/fiverr-rozrobka-saytiv)
+- [Freelancehunt: шукати фрилансера чи найняти розробника напряму](https://programist.v.ua/blog/freelancehunt-chy-naynyaty-rozrobnyka-napryamu)
+- [Хостинг блокує пошту з сайту: чому листи не відправляються і як виправити](https://programist.v.ua/blog/hosting-blokuye-poshtu-z-saytu)
+- [Хостинг пише про перевищення inodes: що це і як звільнити файли](https://programist.v.ua/blog/hosting-perevyshchennya-inodes)
+- [Хостинг попереджає про перевищення навантаження: як оптимізувати сайт](https://programist.v.ua/blog/hosting-perevyshchennya-navantazhennya)
+- [Розробка CRM та ERP системи під замовлення](https://programist.v.ua/blog/integratsiya-saytu-z-crm-erp)
+- [Створення сайтів на Кабанчику: чи варто замовляти складні проєкти](https://programist.v.ua/blog/kabanchik-rozrobka-saytiv)
+- [Landing Page чи багатосторінковий сайт: що вибрати для бізнесу](https://programist.v.ua/blog/landing-chy-bagatostorinkoviy)
+- [Створення сайтів на OLX: чому низька ціна може обійтися дорого](https://programist.v.ua/blog/olx-rozrobka-saytiv)
+- [Перенесення сайту з Tilda та InSales: як зберегти SEO та дизайн](https://programist.v.ua/blog/perenesennya-saytu-z-tilda)
+- [Сайт на конструкторі (Wix, Weblium) чи розробка з нуля](https://programist.v.ua/blog/sayt-na-konstruktori-vs-rozrobka)
+- [Сайт під ключ: що входить у вартість і які етапи розробки](https://programist.v.ua/blog/sayt-pid-klyuch)
+- [Що потрібно знати перед замовленням інтернет-магазину: чек-лист](https://programist.v.ua/blog/shcho-potribno-znaty-pered-zamovlennyam)
+- [Швидка індексація сайту в Google та Bing: огляд сервісу IndexFast](https://programist.v.ua/blog/shvydka-indeksaciya-saytu-indexfast)
+- [Скільки коштує підтримка сайту на місяць](https://programist.v.ua/blog/skilki-koshtuie-pidtrymka-saytu)
+- [Скільки коштує розробка сайту в 2026 році](https://programist.v.ua/blog/skilki-koshtuie-rozrobka-saytu)
+- [Upwork в Україні: як знайти надійного програміста](https://programist.v.ua/blog/upwork-ukraine-yak-znayti-programista)
+- [Як вибрати CMS (движок) для інтернет-магазину у 2026 році](https://programist.v.ua/blog/yak-vybraty-cms)
 
-## 👤 Контакти
+## Контакти
+- **Бренд**: DevMaister (Роман Матвій)
 - **Сайт**: [programist.v.ua](https://programist.v.ua)
-- **Email**: [info@programist.v.ua](mailto:info@programist.v.ua)
-- **Telegram**: [@MatviyRoman](https://t.me/MatviyRoman)
+- **Email**: [hello@programist.v.ua](mailto:hello@programist.v.ua)
+- **Телефон**: +38 073 77 19 340
+- **Telegram**: [@RomanMatviy](https://t.me/RomanMatviy)
 - **GitHub**: [github.com/romanmatviy](https://github.com/romanmatviy)
-- **Website**: [devroman.dev](https://devroman.dev)
